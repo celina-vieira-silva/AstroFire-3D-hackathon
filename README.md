@@ -2,8 +2,8 @@
 
 > **2026 NASA Space Apps Challenge** · **Challenge:** *Flame in Freefall: SI-Powered Fire Safety Insights from Microgravity Combustion Data* · **Team:** 21 PyroRangers
 
-- **LINK VERCEL (Live Demo):** [https://astrofire-3d.vercel.app/](https://astrofire-3d.vercel.app/)
-- **LINK PITCH (30s Video):** [https://www.youtube.com/watch?v=3-Wds9D6F1w](https://www.youtube.com/watch?v=3-Wds9D6F1w)
+- **Live Demo (Vercel):** [https://astrofire-3d.vercel.app/](https://astrofire-3d.vercel.app/)
+- **Pitch Video (30s):** [https://www.youtube.com/watch?v=3-Wds9D6F1w](https://www.youtube.com/watch?v=3-Wds9D6F1w)
 
 **[Full Technical Documentation (50-page PDF)](https://drive.google.com/file/d/1I76fUH7d-4MW_0Z12umlQFeijdn4akI0/view)** · **[References & SI Ledger](docs/references.md)** · **[Visual & Asset Credits](assets/CREDITS.md)** · **[License (MIT)](LICENSE)**
 
